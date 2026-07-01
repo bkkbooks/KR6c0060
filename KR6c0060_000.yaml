@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6c0060/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛經偈釋
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X25/X25n0472.xml
+    old_id: X25n0472
+hash: sha256:4c8d89d766d9bab1a5e57b38aa38c84298f1114a6e024b082f2be1c4fa0531a7

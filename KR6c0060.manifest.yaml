@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6c0060/v1
+canonical_location: https://kanripo.org/bkk/KR6c0060/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金剛經偈釋
+  identifiers:
+    alt_id:
+    - X25n0472
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X25/X25n0472.xml
+    old_id: X25n0472
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0060_000.yaml, hash: 'sha256:4c8d89d766d9bab1a5e57b38aa38c84298f1114a6e024b082f2be1c4fa0531a7'}
+  - {seq: 1, filename: KR6c0060_001.yaml, hash: 'sha256:8824fac0c87082f43a3bc240bf55fee2f22f8e0440064412c6b25cc9bda8d269'}
+  - {seq: 2, filename: KR6c0060_002.yaml, hash: 'sha256:a982af36e7a5a28f8da3908ab0f66843d2246c20895ff0486bdbe063e2f9fd70'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6c0060_001.markers.yaml, hash: 'sha256:b7b0084f3866b7918ab36a5b3782b8fcacaad7261f1b372c1a8ea425c1afa73d'}
+  - {seq: 2, role: markers, filename: assets/KR6c0060_002.markers.yaml, hash: 'sha256:117b95815bd40f07ff91fc3a30baa7bd2b72855fc3ba3fda659bc9ff02c24731'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6c0060_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 7693
+  label: 金剛般若波羅蜜經偈釋上宗通卷八
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6c0060_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 7251
+  label: 金剛般若波羅蜜經偈釋下宗通卷九。
+  type: juan
+  level: 1
+hash: sha256:fd9ff860ce1423a5bb74d161a7dd37d5cb9936b0159b30b7016d1cf3093cf21d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
